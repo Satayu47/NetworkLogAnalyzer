@@ -1,0 +1,67 @@
+{
+  "threats": {
+    "185.220.101.32": {
+      "threat_type": "geographic_anomaly",
+      "reason": "Known suspicious IP range",
+      "severity": "medium",
+      "threat_types": [
+        "geographic_anomaly"
+      ],
+      "ip_classification": "public",
+      "risk_score": 25
+    },
+    "198.51.100.7": {
+      "threat_type": "automated_attack",
+      "average_interval_seconds": 4.583333333333333,
+      "timing_consistency": 0.7918995792316437,
+      "total_events": 13,
+      "attack_duration_minutes": 0.9166666666666666,
+      "severity": "medium",
+      "threat_types": [
+        "automated_attack"
+      ],
+      "ip_classification": "private",
+      "risk_score": 30
+    },
+    "203.0.113.10": {
+      "threat_type": "brute_force",
+      "failed_attempts": 8,
+      "unique_ports": 1,
+      "unique_targets": 1,
+      "attack_duration_seconds": 120.0,
+      "first_seen": "2025-11-05T10:01:15",
+      "last_seen": "2025-11-05T10:03:15",
+      "severity": "unknown",
+      "threat_types": [
+        "brute_force"
+      ],
+      "ip_classification": "private",
+      "risk_score": 40
+    }
+  },
+  "summary": {
+    "total_events_analyzed": 26,
+    "unique_source_ips": 3,
+    "denied_events": 26,
+    "threats_detected": 3,
+    "threat_breakdown": {
+      "geographic_anomaly": 1,
+      "automated_attack": 1,
+      "brute_force": 1
+    },
+    "severity_breakdown": {
+      "medium": 2,
+      "unknown": 1
+    },
+    "threat_level": "low"
+  },
+  "analysis_metadata": {
+    "analysis_timestamp": "2025-11-05T20:03:45.367864",
+    "events_processed": 26,
+    "time_range": {
+      "start": "2025-11-05T10:01:15",
+      "end": "2025-11-05T10:06:20"
+    },
+    "analyzer_version": "1.0.0"
+  }
+}

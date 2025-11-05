@@ -1,0 +1,60 @@
+# Configuration for Network Log Analyzer
+
+# Detection Thresholds
+detection:
+  brute_force_threshold: 5      # Failed attempts to trigger brute force alert
+  port_scan_threshold: 5        # Different ports to trigger port scan alert
+  time_window_minutes: 60       # Time window for pattern analysis
+  whitelist_ips:                # IPs to exclude from analysis
+    - "192.168.1.0/24"         # Internal network
+    - "10.0.0.0/8"             # Private networks
+    - "172.16.0.0/12"          # Private networks
+
+# Threat Classification
+threat_levels:
+  low: 
+    failed_attempts: [1, 4]
+    ports_targeted: [1, 2]
+  medium:
+    failed_attempts: [5, 15]
+    ports_targeted: [3, 10]
+  high:
+    failed_attempts: [16, 50]
+    ports_targeted: [11, 25]
+  critical:
+    failed_attempts: [51, 999999]
+    ports_targeted: [26, 999999]
+
+# Common Attack Ports
+attack_ports:
+  ssh: [22]
+  rdp: [3389]
+  ftp: [21]
+  telnet: [23]
+  web: [80, 443, 8080, 8443]
+  database: [1433, 3306, 5432, 27017, 6379]
+  dns: [53]
+  email: [25, 110, 143, 993, 995]
+
+# Output Configuration
+output:
+  save_json: true
+  save_csv: true
+  generate_charts: true
+  chart_format: "png"
+  report_format: "html"
+
+# Performance Settings
+performance:
+  max_memory_mb: 512
+  batch_size: 10000
+  enable_parallel: true
+  max_workers: 4
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  file: "analyzer.log"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  rotation: "daily"
+  retention: 30

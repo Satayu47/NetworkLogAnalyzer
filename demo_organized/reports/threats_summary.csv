@@ -1,0 +1,4 @@
+,threat_type,reason,severity,threat_types,ip_classification,risk_score,average_interval_seconds,timing_consistency,total_events,attack_duration_minutes,failed_attempts,unique_ports,unique_targets,attack_duration_seconds,first_seen,last_seen
+185.220.101.32,geographic_anomaly,Known suspicious IP range,medium,['geographic_anomaly'],public,25,,,,,,,,,,
+198.51.100.7,automated_attack,,medium,['automated_attack'],private,30,4.583333333333333,0.7918995792316437,13.0,0.9166666666666666,,,,,,
+203.0.113.10,brute_force,,unknown,['brute_force'],private,40,,,,,8.0,1.0,1.0,120.0,2025-11-05T10:01:15,2025-11-05T10:03:15

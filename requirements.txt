@@ -1,0 +1,8 @@
+pandas
+matplotlib
+pyyaml
+rich
+click
+plotly
+seaborn
+psutil
